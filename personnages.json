@@ -1,0 +1,98 @@
+[
+  {
+    "nom": "Yoichi Isagi",
+    "image": "images/isagi.png",
+    "poste": "Avant-centre",
+    "description": "Stratège naturel, Isagi analyse les situations avec sa vision de jeu exceptionnelle.",
+    "stats": {
+      "vision": 90,
+      "tir": 82,
+      "vitesse": 75,
+      "mental": 95
+    }
+  },
+  {
+    "nom": "Meguru Bachira",
+    "image": "images/bachira.png",
+    "poste": "Attaquant",
+    "description": "Dribbleur instinctif, il joue selon sa propre inspiration et aime les duels.",
+    "stats": {
+      "dribble": 95,
+      "créativité": 90,
+      "vitesse": 80,
+      "mental": 70
+    }
+  },
+  {
+    "nom": "Rin Itoshi",
+    "image": "images/itoshi.png",
+    "poste": "Milieu offensif",
+    "description": "Talentueux et ambitieux, Rin est un joueur complet avec une technique raffinée.",
+        "stats": {
+        "passe": 88,
+        "tir": 92,
+        "vitesse": 85,
+        "mental": 90
+        }
+    },
+     {
+        "nom": "Oliver Aiku",
+        "image": "images/aiku.png",
+        "poste": "Defenseur",
+        "description": "Leader charismatique, Aiku est un défenseur solide avec une grande vision du jeu.",
+        "stats": {
+        "tacle": 90,
+        "anticipation": 85,
+        "vision": 80,
+        "mental": 95
+        }
+    },
+    {
+        "nom": "Shidou Ryusei",
+        "image": "images/shidou.png",
+        "poste": "Attaquant",
+        "description": "Provocateur et audacieux, Shidou est connu pour ses tirs puissants et sa personnalité flamboyante.",
+        "stats": {
+        "tir": 95,
+        "vitesse": 88,
+        "dribble": 80,
+        "mental": 85
+        }
+    },
+     {
+        "nom": "Nagi Seishiro",
+        "image": "images/nagi.png",
+        "poste": "Attaquant",
+        "description": "Talentueux mais paresseux, Nagi est un prodige du football qui brille par sa technique.",
+        "stats": {
+        "tir": 90,
+        "controle": 98,
+        "dribble": 80,
+        "mental": 75
+        }
+    },
+     {
+        "nom": "Chigiri Hyoma",
+        "image": "images/shidou.png",
+        "poste": "Allier gauche",
+        "description": "Rapide et agile, Chigiri utilise sa vitesse pour déstabiliser les défenses adverses.",
+        "stats": {
+        "tir": 95,
+        "vitesse": 88,
+        "dribble": 80,
+        "mental": 85
+        }
+    },
+  {
+    "nom": "Hiori Yo",
+    "image": "images/hiori.jpg",
+    "poste": "Milieu offensif",
+    "description": "Calme et intelligent, Hiori excelle dans les passes tranchantes et les enchaînements rapides.",
+    "stats": {
+      "passe": 93,
+      "anticipation": 88,
+      "tir": 75,
+      "mental": 80
+    }
+  }
+]
